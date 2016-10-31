@@ -1,3 +1,8 @@
+Kmolab課程導引網誌
+
+http://chiamingyen.github.io/kmolab/blog/tag/2016fallcp.html
+----------
+
 Leo 用法 :
 
 ctrl+u=up line
