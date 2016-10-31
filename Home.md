@@ -27,10 +27,16 @@ https://s40223201.github.io/
 10/31上課內容
 
 cd tmp
+
 git clone https://github.com/mdecourse/2016fllcp_hw
+
 cd 2016fllcp_hw
+
 git branch
+
 用leo開
+
 在@edit pelicanconf.py 
+
 改AUTHOR='40223201'
 SITENAME = '2016Fall CPB 課程網誌 (虎尾科大MDE)'
