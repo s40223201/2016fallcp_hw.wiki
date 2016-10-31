@@ -5,6 +5,9 @@ http://chiamingyen.github.io/kmolab/blog/tag/2016fallcp.html
 班級課程倉儲
 
 https://github.com/mdecourse/2016fallcpb 
+
+課程採用ShareX來錄製影片
+
 ----------
 
 Leo 用法 :
