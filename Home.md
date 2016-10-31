@@ -18,13 +18,13 @@ ctrl+i(intert)=create 節點
 勾選近端網址不使用Proxy伺服器
 
 -----------
-9/19上課內容(Week 2)
+#9/19上課內容(Week 2)
 
 在網頁上Show出學號 
 https://s40223201.github.io/
 
 ----------
-10/31上課內容
+ #10/31上課內容
 
 cd tmp
 
@@ -39,4 +39,5 @@ git branch
 在@edit pelicanconf.py 
 
 改AUTHOR='40223201'
+
 SITENAME = '2016Fall CPB 課程網誌 (虎尾科大MDE)'
