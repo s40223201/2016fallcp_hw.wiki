@@ -34,7 +34,7 @@ cd 2016fllcp_hw
 
 git branch
 
-用leo開
+用leo開yen.leo
 
 在@edit pelicanconf.py 
 
