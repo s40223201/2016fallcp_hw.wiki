@@ -18,5 +18,7 @@ ctrl+i(intert)=create 節點
 
 -----------
 9/19上課內容(Week 2)
-在網頁上Show出學號 https://s40223201.github.io/
+
+在網頁上Show出學號 
+https://s40223201.github.io/
 
