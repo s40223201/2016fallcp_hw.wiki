@@ -1,9 +1,9 @@
 Kmolab課程導引網誌
 http://chiamingyen.github.io/kmolab/blog/tag/2016fallcp.html
 
-班級的課程倉儲
+班級課程倉儲
 
-https://github.com/mdecourse/2016fallcpb 班級的課程倉儲
+https://github.com/mdecourse/2016fallcpb 
 ----------
 
 Leo 用法 :
