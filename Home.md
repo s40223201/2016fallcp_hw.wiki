@@ -80,3 +80,33 @@ git branch
 改AUTHOR='40223201'
 
 SITENAME = '2016Fall CPB 課程網誌 (虎尾科大MDE)'
+
+
+找出未納入分組的人員名單
+
+data2 = open("w6_group.txt").read()
+
+group = data2.splitlines()
+
+result_g = []
+
+for i in group:
+
+for j in i.split(",")[:-1]
+
+[:-1]是刪除最後一位
+
+result_g.append(j)
+
+print(result_g)
+
+
+data3 = open("w6_list.txt").read()
+
+registered=data3.splitlines()
+
+for m in registered:
+
+if m not in result_g:
+
+print(m)
