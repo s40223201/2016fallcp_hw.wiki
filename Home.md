@@ -46,7 +46,8 @@ sline = line.split(",")[:-1]
 
 for m in sline:
 
-    result_g.append(m)
+result_g.append(m)
+
 print(result_g)
 
 data = open("w6_list.txt").read()
