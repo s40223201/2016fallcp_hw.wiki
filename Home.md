@@ -14,7 +14,8 @@ ctrl+i(intert)=create 節點
 
 -----------
 
-變更Proxy proxy.mde.tw 3128 將近端網址打勾
+變更Proxy proxy.mde.tw   連接3128 
+勾選近端網址不使用Proxy伺服器
 
 -----------
 9/19上課內容(Week 2)
