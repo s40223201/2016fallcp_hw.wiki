@@ -41,8 +41,7 @@ registered = []
 for line in group:
 
 sline = line.split(",")[:-1]
-
-上一行的[:-1]是刪除最後一位
+      [:-1]是刪除最後一位
 
 for m in sline:
 
