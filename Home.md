@@ -24,6 +24,13 @@ ctrl+i(intert)=create 節點
 https://s40223201.github.io/
 
 ----------
+#10/24
+
+2016fallcpb 的分組資料在倉儲中的 w6_group.txt
+而從學校修課系統下載的修課人員名條為 w6_list.txt
+找出未納入分組的人員名單
+
+----------
 #10/31上課內容
 
 cd tmp
