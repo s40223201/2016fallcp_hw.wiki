@@ -11,4 +11,9 @@ ctrl+l=left line
 ctrl+b=python 程式
 
 ctrl+i(intert)=create 節點
+-----------
+變更Proxy proxy.mde.tw 3128 將近端網址打勾
+-----------
+9/19上課內容(Week 2)
+在網頁上Show出學號 https://s40223201.github.io/
 
