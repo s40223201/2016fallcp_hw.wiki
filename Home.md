@@ -122,3 +122,32 @@ for m in registered:
 if m not in result_g:
 
 print(m)
+----------
+#11/14上課內容
+leo editor
+
+以程式方法管理資料
+
+有從屬關係的樹狀架構
+
+@edit與@button用法
+
+ctrl+b用法
+
+try:except:用法
+
+網誌
+
+web blog=Weblog(WWW->browser)
+
+category
+
+tag
+
+search
+
+date
+
+pelican markdown html
+
+下周上課前，到圖書館至少借一本與課程相關的書，並利用三個禮拜閱讀完畢，將心得寫在個人網誌上。
